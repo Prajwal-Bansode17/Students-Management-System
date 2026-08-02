@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b606e84f-9d2e-435f-a464-32d3bf6ce05c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/sqlite_jdbc_3_50_3_0.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/StudentsManagementSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/student_management.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/dao/StudentDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/database/DBConnection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/database/DatabaseInitializer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/service/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/StudentManagement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/InputValidator.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="18" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="package-info" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000387524517051" />
+      <entry key="S2" value="1.0934739771633581" />
+      <entry key="S5" value="1.6291368612485781" />
+      <entry key="S10" value="2.3474227819303044" />
+      <entry key="S30" value="3.9060594336309977" />
+      <entry key="S60" value="5.664115335539069" />
+      <entry key="M2" value="8.12329273037516" />
+      <entry key="M5" value="11.66246032662452" />
+      <entry key="M10" value="13.948994030517095" />
+      <entry key="M15" value="15.252420147792728" />
+      <entry key="M30" value="18.789031810879248" />
+      <entry key="H1" value="25.24967901189776" />
+      <entry key="H2" value="33.320473647107285" />
+      <entry key="H4" value="42.02096560149518" />
+      <entry key="D1" value="58.4199770681357" />
+      <entry key="W1" value="63.13100392269771" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="2.9881386115845584E-201" />
+      <entry key="S30" value="1.4403462727549864E-67" />
+      <entry key="S60" value="3.7951894191923894E-34" />
+      <entry key="M2" value="1.948124590264284E-17" />
+      <entry key="M5" value="2.069410704819964E-7" />
+      <entry key="M10" value="4.549077604108292E-4" />
+      <entry key="M15" value="0.0059149202994262205" />
+      <entry key="M30" value="0.07690851903024927" />
+      <entry key="H1" value="0.27732385225625533" />
+      <entry key="H2" value="0.5266154690628215" />
+      <entry key="H4" value="0.7256827606212107" />
+      <entry key="D1" value="0.9479624491784482" />
+      <entry key="W1" value="0.9923947264101299" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9265880618903709" />
+      <entry key="MS500" value="0.9849044502760942" />
+      <entry key="S2" value="1.0891788001110143" />
+      <entry key="S5" value="1.6261574300546742" />
+      <entry key="S10" value="2.345055295669329" />
+      <entry key="S30" value="3.904673117341654" />
+      <entry key="S60" value="5.6631000289606455" />
+      <entry key="M2" value="8.122548308439745" />
+      <entry key="M5" value="11.662011631801269" />
+      <entry key="M10" value="13.949156141204945" />
+      <entry key="M15" value="15.258026748323022" />
+      <entry key="M30" value="18.86516077465409" />
+      <entry key="H1" value="25.52570942664361" />
+      <entry key="H2" value="33.84586208909689" />
+      <entry key="H4" value="42.7457946955835" />
+      <entry key="D1" value="59.3677499019387" />
+      <entry key="W1" value="64.12337013641938" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3HMOcjWNVnOqUQZwXwa3Tixh942" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Prajwal Bansode/Desktop/StudentsManagementSystem/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Prajwal Bansode\Desktop\StudentsManagementSystem\src\database" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b606e84f-9d2e-435f-a464-32d3bf6ce05c" name="Changes" comment="" />
+      <created>1785674560737</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785674560737</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>12</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
