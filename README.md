@@ -116,6 +116,15 @@ git clone https://github.com/YOUR_USERNAME/StudentManagementSystem.git
 
 ---
 
+## Future Enhancements
+
+- Search Student by Name
+- Java Swing GUI
+- User Authentication
+- Attendance Management
+- Course Management
+
+---
 ## 📝 Note
 
 This project was built as a learning project by **Prajwal Bansode** using Java, JDBC, and SQLite, with assistance from ChatGPT for guidance, debugging, and code explanations.
