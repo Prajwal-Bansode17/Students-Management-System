@@ -1,7 +1,4 @@
-# Compiled Java files
-*.class
-
-# IntelliJ IDEA
+# IntelliJ
 .idea/
 *.iml
 out/
@@ -9,9 +6,8 @@ out/
 # VS Code
 .vscode/
 
-# Database (optional)
-# Uncomment the next line if you don't want to upload your database
-# database/student_management.db
+# Java
+*.class
 
 # OS files
 .DS_Store
