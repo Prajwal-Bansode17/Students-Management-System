@@ -125,6 +125,6 @@ git clone https://github.com/YOUR_USERNAME/StudentManagementSystem.git
 - Course Management
 
 ---
-## 📝 Note
+## 🎯 Purpose
 
-This project was built as a learning project by **Prajwal Bansode** using Java, JDBC, and SQLite, with assistance from ChatGPT for guidance, debugging, and code explanations.
+This project was developed by **Prajwal Bansode** for learning and practicing Java, JDBC, SQLite, and CRUD operations.
